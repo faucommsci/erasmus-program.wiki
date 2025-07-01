@@ -8,3 +8,14 @@ To do so, follow these steps:
 1. If the information is incorrect, please update the relevant entries in the following datasets:
    - [universities-geo_locations_de.csv](https://github.com/faucommsci/erasmus-program/blob/main/data/universities-geo_locations_de.csv)
    - [universities-geo_locations_en.csv](https://github.com/faucommsci/erasmus-program/blob/main/data/universities-geo_locations_en.csv)
+
+## Update of Information About Important Dates
+
+To ensure that the information about important dates and deadlines for each academic year on the front page is up to date, please check the website of the [International Relations Office at the FAU](https://ib.wiso.fau.de/) at the beginning of each winter semester for the following dates:
+	•	International Day
+	•	Activation of the online application
+	•	Application deadline
+
+Then, update them accordingly in the file [index_en.qmd](https://github.com/faucommsci/erasmus-program/blob/main/index_en.qmd).
+
+
