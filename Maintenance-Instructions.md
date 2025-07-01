@@ -1,6 +1,6 @@
 ## Update of the Information About Partner Universities
 
-To ensure that the information about our partner universities is up to date, please review the data provided by the [International Relations Office at the FAU](https://ib.wiso.fau.de/outgo/wege-ins-ausland/partneruniversitaeten/erasmus/) at least once a year — preferably in the weeks leading up to the annual “International Day.”
+To ensure that the information about our partner universities is up to date, please review the data provided by the [International Relations Office at the FAU](https://ib.wiso.fau.de/outgo/wege-ins-ausland/partneruniversitaeten/erasmus/) at least once a year — preferably in the weeks leading up to the annual [International Day](https://www.wiso-international-day.fau.de/).
 
 To do so, follow these steps:
 1. Open and run the file [data-creation-scraping.qmd](https://github.com/faucommsci/erasmus-program/blob/main/automatic_information_exctraction/data-creation-scraping.qmd).
